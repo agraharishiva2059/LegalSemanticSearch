@@ -63,7 +63,7 @@ Below are sample screenshots of the UI in action:
 
 ---
 
-## ⚡ Getting Started
+## Getting Started
 
 1. Clone the repository:
    ```bash
@@ -85,7 +85,7 @@ Below are sample screenshots of the UI in action:
 
 ---
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.  
 Feel free to use, modify, and distribute with attribution.
